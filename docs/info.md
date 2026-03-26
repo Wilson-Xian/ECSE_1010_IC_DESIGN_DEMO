@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+I made a curcuit. It turns on an LED based on 2 inputs using AND.
 
 ## How to test
 
-Explain how to use your project
+flip switches 1 and 2.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+there is exactly 1 LED.
